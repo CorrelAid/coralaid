@@ -1,0 +1,38 @@
+[project]
+name = "coralaid"
+version = "0.1.0"
+description = "CoralAid Project."
+authors = [{ name = "Your name (or your organization/company/team)" }]
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "loguru>=0.8.0",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+coralaid = "coralaid:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["mkdocs>=1.6.1", "prek>=0.6.1", "pytest>=9.2.0", "ruff>=0.17.6"]
+
+[tool.ruff]
+line-length = 99
+src = ["coralaid"]
+include = ["pyproject.toml", "coralaid/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"] # Add import sorting
+
+[tool.ruff.lint.isort]
+known-first-party = ["coralaid"]
+force-sort-within-sections = true
