@@ -15,11 +15,17 @@ cd coralaid
 uv sync
 ```
 
-# To run your code in notebooks
+## To run your code in notebooks
 
 Create a folder with your name in the `notebooks/` folder. For example `notebooks/diego/`
 
-## Project Organization
+# Resources
+
+- [Global Fishing Watch APIs](https://globalfishingwatch.org/our-apis/)
+- [`#project-coralaid` Slack channel](https://correlaid.slack.com/archives/C0CHKR71AN7)
+- [Initial research](https://docs.google.com/document/d/1DYaLD_Toh76GKT6VR60sCghaqqEtdXjMJpSIuBPASas/edit?tab=t.0#heading=h.ogj40ud31mb8)
+
+# Project Organization
 
 ```
 ├── LICENSE            <- Open-source license if one is chosen
